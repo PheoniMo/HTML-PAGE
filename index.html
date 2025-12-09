@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<title>Personal HTML</title>
+	<style>
+		.center-row {
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			gap: 24px;
+			margin-top: 24px;
+		}
+		.center-row img {
+			width: 180px;
+			height: auto;
+			display: block;
+		}
+		.center-row h2 {
+			margin: 0;
+			font-size: 2rem;
+			text-align: center;
+			font-family: Georgia, serif;
+			text-decoration-line: underline;
+			text-decoration-style: double;
+			text-decoration-thickness: 3px;
+			text-underline-offset: 6px;
+		}
+
+		/* Background GIF / Image examples
+		   - To use a GIF hosted online, put its URL in `background-image: url(...)`.
+		   - To use a local file, either URL-encode spaces (`imgs%20and%20gifs/...`) or rename the folder to remove spaces.
+		   - `background-size: cover` makes it fill the viewport while preserving aspect ratio.
+		*/
+
+		body {
+			background-color: lightblue; /* fallback color */
+			color: #000; /* enforce default text color to avoid unexpected red text */
+		}
+
+		/* Neutralize link colors so they don't appear red by default */
+		a, a:link, a:visited, a:hover, a:active {
+			color: inherit;
+		}
+
+		/* Add the class `bg-gif` to the <body> to enable the GIF background below */
+		.bg-gif {
+			background-image: url('https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExZDBvNWNsbnRwNDkxYmY0NjlyaDkwcHl2Y3NrenRoZTdrMW9qdWd6YyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/TxVVB6PfWMjE4/giphy.gif');
+			background-size: cover;
+			background-position: center;
+			background-repeat: no-repeat;
+			background-attachment: fixed; /* keeps background fixed during scroll */
+		}
+
+		/* Alternative: local file example (encode spaces or rename folder)
+		   url('imgs%20and%20gifs/40faf62d_original.gif')
+		*/
+
+		/* Optional overlay for better contrast (uncomment to use) */
+		.bg-gif::before {
+			content: '';
+			position: fixed;
+			inset: 0;
+			background: rgba(255,255,255,0.0); /* change alpha to darken/lighten */
+			pointer-events: none;
+		}
+	</style>
+</head>
+<body class="bg-gif" style="background-color: lightblue;">
+<h1 style="text-align: center;font-size: 500%;"><img src="https://maguro.carrd.co/assets/images/gallery06/08d1254c_original.png?v=10a293e5"></h1>
+<div class="center-row">
+	<img src="https://maguro.carrd.co/assets/images/gallery13/40faf62d_original.gif?v=10a293e5" alt="left gif">
+	<h2 style="font-size:1000%; color:#F8DE7E;" aria-label="Jazmine &lt;3" title="Jazmine &lt;3"><a href="https://guns.lol/vyseee">Vyseee</a></h2>
+	<img src="https://maguro.carrd.co/assets/images/gallery13/40faf62d_original.gif?v=10a293e5" alt="right gif">
+</div>
+<h1 style="text-align: center;font-size: 500%;"><img src="https://maguro.carrd.co/assets/images/gallery06/08d1254c_original.png?v=10a293e5"></h1>
+</body>
+</html>
